@@ -17,4 +17,3 @@ A Python based slot machine game built to practice intermediate Python concepts.
 - Python
 - random module
 
-  (GAMBLING IS BAD AND I DO NOT SUPPORT GAMBLING ) 
